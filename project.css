@@ -62,3 +62,49 @@ body.process-page {
   font-weight: bold;
   font-size: 60px;
 }
+
+.process-page .container {
+    background-color: #BBBBBB;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.process-page h1 {
+    background-color: turquoise;
+    color: rgb(54, 54, 54);
+    padding: 20px;
+    text-align: center;
+}
+
+.process-page h2 {
+    color: rgb(54, 54, 54);
+    text-align: center;
+}
+
+.process-page .assignment {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border: 1px solid gray;
+}
+
+
+.process-page .assignment h3 {
+    color: black;
+}
+
+
+.process-page .assignment p {
+    color: rgb(54, 54, 54);
+}
+
+
+.process-page .assignment img {
+    width: 250px;
+    border: 2px solid turquoise;
+    margin-top: 10px;
+}
+
+.process-page .assignment:hover {
+    background-color: lightcyan;
+}
