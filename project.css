@@ -108,3 +108,20 @@ body.process-page {
 .process-page .assignment:hover {
     background-color: lightcyan;
 }
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: grey;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+body.process-page {
+    font-family: Arial, sans-serif;
+    padding: 80px 20px 20px; /* extra top space so the fixed navbar doesn't cover the content */
+}
